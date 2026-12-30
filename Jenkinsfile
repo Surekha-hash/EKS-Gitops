@@ -16,12 +16,12 @@ pipeline {
         }
        stage('sonar scanning') {
             steps {
-                
+                echo "Add your code here"
         }
     }
     stage('quality gate') {
         steps {
-           
+            echo "Add you code here"
         }
     }
     stage('artifacts') {
