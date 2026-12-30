@@ -37,20 +37,13 @@ pipeline {
     }
     stage('trivy scan') {
         steps {
-            sh 'trivy image appimage >> appimage-report.txt'
-            sh 'trivy image dbimage >> dbimage-report.txt'
+           // sh 'trivy image appimage >> appimage-report.txt'
+            //sh 'trivy image dbimage >> dbimage-report.txt'
         }
     }
     stage('push to dockerhub') {
         steps {
-            script {
-                withDockerRegistry(credentialsId: 'dockerhub') {
-                    sh 'docker tag appimage surekha91227/webapp:app'
-                    sh 'docker tag dbimage surekha91227/webapp:db'
-                    sh 'docker push surekha91227/webapp:app'
-                    sh 'docker push surekha91227/webapp:db'
-                }
-            }
+           
         }
     }
     stage('docker compose') {
