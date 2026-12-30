@@ -37,13 +37,14 @@ pipeline {
     }
     stage('trivy scan') {
         steps {
+             echo "Add you nexus script here"
            // sh 'trivy image appimage >> appimage-report.txt'
             //sh 'trivy image dbimage >> dbimage-report.txt'
         }
     }
     stage('push to dockerhub') {
         steps {
-           
+            echo "Add you nexus script here"
         }
     }
     stage('docker compose') {
