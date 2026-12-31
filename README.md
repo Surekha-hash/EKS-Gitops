@@ -22,9 +22,9 @@ A practice project: a Java (Spring) web application with MySQL, containerized wi
 - `k8s/`: Kubernetes manifests
 
 ## Screenshots
-![](1a.PNG)
-![](2a.PNG)
-![](3a.PNG)
+![](images/1a.PNG)
+![](images/2a.PNG)
+![](images/3a.PNG)
 
 ### Jenkins pipeline
 ![Jenkins pipeline](screenshots/jenkins-pipeline.png)
