@@ -24,7 +24,7 @@ A practice project: a Java (Spring) web application with MySQL, containerized wi
 ## Screenshots
 
 ### Jenkins pipeline
-![Jenkins pipeline](screenshots/images/3a.PNG)
+![Jenkins pipeline](images/3a.PNG)
 
 ### Argo CD application
 ![Argo CD resources](images/1a.PNG)
