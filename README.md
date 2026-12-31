@@ -22,17 +22,11 @@ A practice project: a Java (Spring) web application with MySQL, containerized wi
 - `k8s/`: Kubernetes manifests
 
 ## Screenshots
-![](images/1a.PNG)
-![](images/2a.PNG)
-![](images/3a.PNG)
 
 ### Jenkins pipeline
-![Jenkins pipeline](screenshots/jenkins-pipeline.png)
+![Jenkins pipeline](screenshots/images/3a.PNG)
 
 ### Argo CD application
-![Argo CD resources](screenshots/argocd-1.png)
-![Argo CD MySQL and HPA](screenshots/argocd-2.png)
+![Argo CD resources](images/1a.PNG)
+![Argo CD MySQL and HPA](images/2a.PNG)
 
-## Planned improvements
-
-The Sonar scan, quality gate, artifact upload, Trivy scan and Docker Hub push stages are placeholders and are not implemented yet.
